@@ -1,0 +1,67 @@
+{
+  "papers": [
+    {
+      "pmcid": "PMC7568301",
+      "title": "Characterization and engineering of a two-enzyme system for plastics depolymerization",
+      "authors": [
+        "Brandon C. Knott",
+        "Erika Erickson",
+        "Mark D. Allen",
+        "Japheth E. Gado",
+        "Rosie Graham",
+        "Fiona L. Kearns",
+        "Isabel Pardo",
+        "Ece Topuzlu",
+        "Jared J. Anderson",
+        "Harry P. Austin",
+        "Graham Dominick",
+        "Christopher W. Johnson",
+        "Nicholas A. Rorrer",
+        "Caralyn J. Szostkiewicz",
+        "Valérie Copié",
+        "Christina M. Payne",
+        "H. Lee Woodcock",
+        "Bryon S. Donohoe",
+        "Gregg T. Beckham",
+        "John E. McGeehan"
+      ],
+      "year": 2020,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.2006753117",
+      "doi_url": "https://doi.org/10.1073/pnas.2006753117",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7568301/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://www.pnas.org/doi/10.1073/pnas.2006753117",
+      "excerpt_file": "PMC7568301.json",
+      "adaptation": "Selected facts paraphrased in English, with short assay labels added and publication locations retained. Correspondence details and unrelated material omitted."
+    },
+    {
+      "pmcid": "PMC10636135",
+      "title": "Computational design of highly efficient thermostable MHET hydrolases and dual enzyme system for PET recycling",
+      "authors": [
+        "Jun Zhang",
+        "Hongzhao Wang",
+        "Zhaorong Luo",
+        "Zhenwu Yang",
+        "Zixuan Zhang",
+        "Pengyu Wang",
+        "Mengyu Li",
+        "Yi Zhang",
+        "Yue Feng",
+        "Diannan Lu",
+        "Yushan Zhu"
+      ],
+      "year": 2023,
+      "journal": "Communications Biology",
+      "doi": "10.1038/s42003-023-05523-5",
+      "doi_url": "https://doi.org/10.1038/s42003-023-05523-5",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10636135/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://www.nature.com/articles/s42003-023-05523-5#rightslink",
+      "excerpt_file": "PMC10636135.json",
+      "adaptation": "Selected facts paraphrased in English and two Table 1 rows reformatted, with short assay labels added and publication locations retained. Correspondence details and unrelated material omitted."
+    }
+  ]
+}

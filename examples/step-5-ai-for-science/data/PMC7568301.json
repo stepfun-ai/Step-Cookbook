@@ -1,0 +1,40 @@
+{
+  "paper_id": "PMC7568301",
+  "segments": [
+    {
+      "segment_id": "K-M01",
+      "locator": "Methods · MHETase Kinetics and Turnover Experiments",
+      "text": "The soluble-substrate incubations used HPLC to assess hydrolysis. Methanol and heating at 85 °C for 10 min stopped the reaction."
+    },
+    {
+      "segment_id": "K-F03",
+      "locator": "Fig. 3 caption · panels E and F",
+      "text": "For the MHET turnover assay, the panels report measurements at 30 °C with 5 nM purified enzyme and 250 µM MHET."
+    },
+    {
+      "segment_id": "K-R01",
+      "locator": "Results · Biochemical Characterization of Active-Site MHETase Mutants and Homologs Reveals Important Residues for MHET Hydrolytic Activity · Fig. 3E",
+      "text": "In the MHET turnover assay, MHETase E226T had about half the wild-type MHET activity. MHETase S225A was catalytically inactive."
+    },
+    {
+      "segment_id": "K-R02",
+      "locator": "Results · Unique Structural Features between MHETase and PETase Determine Substrate Specificity and Stability · Fig. 3F",
+      "text": "For the MHET turnover assay, wild-type PETase showed no detectable activity on MHET. Lidded PETase had weak but measurable turnover on MHET: kcat was 0.11 ± 0.02 s⁻¹."
+    },
+    {
+      "segment_id": "K-R03",
+      "locator": "Results · MHETase Is Catalytically Inactive on MHE-Isophthalate and MHE-Furanoate · SI Appendix, Fig. S14",
+      "text": "In the substrate specificity assay with wild-type MHETase, no hydrolysis activity was detected for MHEI or MHEF after 24 h at 30 °C, across 25–250 µM substrate. MHET was fully hydrolyzed under the same reaction conditions."
+    },
+    {
+      "segment_id": "K-M02",
+      "locator": "Methods · MHETase Synergy with PETase",
+      "text": "In the PET film loading assay, HPLC tracked the total release of BHET, MHET and TPA from amorphous PET film."
+    },
+    {
+      "segment_id": "K-R04",
+      "locator": "Results · PETase and MHETase Act Synergistically during PET Depolymerization · Fig. 4A and SI Appendix, Table S4",
+      "text": "The PET film loading assay used amorphous PET film at 30 °C for 96 h. Wild-type MHETase alone showed no activity on the film in the product-release assay. For wild-type PETase alone, product release increased with enzyme loading across the tested series (0–2.0 mg enzyme/g PET)."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "paper_id": "PMC10636135",
+  "segments": [
+    {
+      "segment_id": "Z-M01",
+      "locator": "Methods · Kinetic measurements of MHET hydrolysis",
+      "text": "For the MHET kinetics assay, substrate concentrations ranged from 2 to 20 mM MHET. The initial rate was derived from TPA measured by HPLC over time."
+    },
+    {
+      "segment_id": "Z-T01",
+      "locator": "Table 1 · selected rows",
+      "text": "MHET kinetics assay; selected rows from the Est30 screen. Substrate: MHET.\nVariant | kcat (s⁻¹) | kcat/Km (mM⁻¹ s⁻¹) | Tm (°C)\nEst30 WT | 1.17 ± 0.14 | 0.13 | 74.07 ± 0.14\nEst30 M8 (I171K/G130L) | 21.43 ± 1.12 | 4.70 | 67.58 ± 0.13"
+    },
+    {
+      "segment_id": "Z-T01D",
+      "locator": "Table 1 · footnote d",
+      "text": "The MHET kinetics assay ran for 10 min at 50 °C with 0.5 µM purified enzyme in 50 mM sodium phosphate, pH 7.5. Measurements were made in triplicate."
+    },
+    {
+      "segment_id": "Z-T01E",
+      "locator": "Table 1 · footnote e",
+      "text": "The Tm values came from differential scanning calorimetry using a 30–120 °C temperature scan."
+    },
+    {
+      "segment_id": "Z-M02",
+      "locator": "Methods · pH profile and temperature profile of MHET hydrolysis activity",
+      "text": "The MHET condition profile used Est30 M8 (I171K/G130L) with 200 nM enzyme and 4.8 mM MHET in 50 mM sodium phosphate for 10 min. The pH series was 6.0, 6.5, 7.0, 7.5 and 8.0 at 50 °C. The temperature series spanned 40–70 °C at pH 7.5."
+    },
+    {
+      "segment_id": "Z-R01",
+      "locator": "Results · Characterization of the activity, stability, and structure of each in silico-designed variant · Figs. S11–S12",
+      "text": "The MHET condition profile for Est30 M8 (I171K/G130L) identified 50 °C and pH 7.5 as the best tested conditions for MHET hydrolysis."
+    },
+    {
+      "segment_id": "Z-F02",
+      "locator": "Fig. 2 caption · panel i",
+      "text": "The PET scaffold screen used post-consumer bottle-grade PET powder (200–500 µm) for 24 h at 50 °C with 0.5 µM enzyme and 100 mM sodium phosphate at pH 8.0. PET powder loading was 0.16%."
+    },
+    {
+      "segment_id": "Z-R02",
+      "locator": "Results · Thermostable scaffold selection from structural database for MHET hydrolysis · Fig. 2i",
+      "text": "In the PET scaffold screen, the 1TQH scaffold showed almost no activity toward post-consumer bottle-grade PET powder compared with the 1EVQ scaffold. The 1EVQ scaffold reached about one seventh of FAST-PETase activity in that screen."
+    }
+  ]
+}
