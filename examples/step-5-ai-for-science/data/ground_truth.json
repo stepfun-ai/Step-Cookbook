@@ -1,0 +1,464 @@
+{
+  "annotation_scope": "Manually checked against the source sections listed in the supplied excerpts. Applies to the curated excerpts only. Quotes locate evidence in the adapted input text. Non-detection is scoped to the stated readout and carries no numerical detection limit.",
+  "papers": [
+    {
+      "paper_id": "PMC7568301",
+      "experiments": [
+        {
+          "assay": "MHET turnover assay",
+          "variant": "MHETase E226T",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": null,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": 0.005,
+            "substrate_min_mm": 0.25,
+            "substrate_max_mm": 0.25
+          },
+          "outcome": {
+            "status": "low_activity",
+            "observation": "Approximately half the MHET activity of wild-type MHETase."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-F03",
+              "quote": "30 °C with 5 nM purified enzyme and 250 µM MHET"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R01",
+              "quote": "MHETase E226T had about half the wild-type MHET activity."
+            }
+          ]
+        },
+        {
+          "assay": "MHET turnover assay",
+          "variant": "MHETase S225A",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": null,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": 0.005,
+            "substrate_min_mm": 0.25,
+            "substrate_max_mm": 0.25
+          },
+          "outcome": {
+            "status": "inactive",
+            "observation": "Catalytically inactive in the MHET turnover assay."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-F03",
+              "quote": "30 °C with 5 nM purified enzyme and 250 µM MHET"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R01",
+              "quote": "MHETase S225A was catalytically inactive."
+            }
+          ]
+        },
+        {
+          "assay": "MHET turnover assay",
+          "variant": "wild-type PETase",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": null,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": 0.005,
+            "substrate_min_mm": 0.25,
+            "substrate_max_mm": 0.25
+          },
+          "outcome": {
+            "status": "not_detected",
+            "observation": "No detectable MHET turnover."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-F03",
+              "quote": "30 °C with 5 nM purified enzyme and 250 µM MHET"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R02",
+              "quote": "wild-type PETase showed no detectable activity on MHET."
+            }
+          ]
+        },
+        {
+          "assay": "MHET turnover assay",
+          "variant": "Lidded PETase",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": null,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": 0.005,
+            "substrate_min_mm": 0.25,
+            "substrate_max_mm": 0.25
+          },
+          "outcome": {
+            "status": "low_activity",
+            "observation": "Measurable but weak MHET turnover, kcat 0.11 ± 0.02 s⁻¹."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-F03",
+              "quote": "30 °C with 5 nM purified enzyme and 250 µM MHET"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R02",
+              "quote": "Lidded PETase had weak but measurable turnover on MHET: kcat was 0.11 ± 0.02 s⁻¹."
+            }
+          ]
+        },
+        {
+          "assay": "substrate specificity assay",
+          "variant": "wild-type MHETase",
+          "substrate": "MHEI",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": 1440,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": null,
+            "substrate_min_mm": 0.025,
+            "substrate_max_mm": 0.25
+          },
+          "outcome": {
+            "status": "not_detected",
+            "observation": "No MHEI hydrolysis activity was detected by the assay."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-R03",
+              "quote": "after 24 h at 30 °C, across 25–250 µM substrate"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R03",
+              "quote": "no hydrolysis activity was detected for MHEI or MHEF"
+            }
+          ]
+        },
+        {
+          "assay": "substrate specificity assay",
+          "variant": "wild-type MHETase",
+          "substrate": "MHEF",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": 1440,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": null,
+            "substrate_min_mm": 0.025,
+            "substrate_max_mm": 0.25
+          },
+          "outcome": {
+            "status": "not_detected",
+            "observation": "No MHEF hydrolysis activity was detected by the assay."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-R03",
+              "quote": "after 24 h at 30 °C, across 25–250 µM substrate"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R03",
+              "quote": "no hydrolysis activity was detected for MHEI or MHEF"
+            }
+          ]
+        },
+        {
+          "assay": "substrate specificity assay",
+          "variant": "wild-type MHETase",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": 1440,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": null,
+            "substrate_min_mm": 0.025,
+            "substrate_max_mm": 0.25
+          },
+          "outcome": {
+            "status": "active",
+            "observation": "Complete hydrolysis under the shared reaction conditions."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-R03",
+              "quote": "after 24 h at 30 °C, across 25–250 µM substrate"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R03",
+              "quote": "MHET was fully hydrolyzed under the same reaction conditions."
+            }
+          ]
+        },
+        {
+          "assay": "PET film loading assay",
+          "variant": "wild-type MHETase",
+          "substrate": "amorphous PET film",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": 5760,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": null,
+            "substrate_min_mm": null,
+            "substrate_max_mm": null
+          },
+          "outcome": {
+            "status": "not_detected",
+            "observation": "No hydrolysis activity observed at the HPLC total product-release readout."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-R04",
+              "quote": "amorphous PET film at 30 °C for 96 h"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R04",
+              "quote": "Wild-type MHETase alone showed no activity on the film in the product-release assay."
+            }
+          ]
+        },
+        {
+          "assay": "PET film loading assay",
+          "variant": "wild-type PETase",
+          "substrate": "amorphous PET film",
+          "condition": {
+            "temperature_c": 30,
+            "ph": null,
+            "duration_min": 5760,
+            "buffer": null,
+            "buffer_mm": null,
+            "enzyme_um": null,
+            "substrate_min_mm": null,
+            "substrate_max_mm": null
+          },
+          "outcome": {
+            "status": "active",
+            "observation": "Product release increased as PETase loading increased across the tested series."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "K-R04",
+              "quote": "amorphous PET film at 30 °C for 96 h"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "K-R04",
+              "quote": "For wild-type PETase alone, product release increased with enzyme loading"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": "PMC10636135",
+      "experiments": [
+        {
+          "assay": "MHET kinetics assay",
+          "variant": "Est30 WT",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 50,
+            "ph": 7.5,
+            "duration_min": 10,
+            "buffer": "sodium phosphate",
+            "buffer_mm": 50,
+            "enzyme_um": 0.5,
+            "substrate_min_mm": 2,
+            "substrate_max_mm": 20
+          },
+          "outcome": {
+            "status": "active",
+            "observation": "kcat 1.17 ± 0.14 s⁻¹; catalytic efficiency 0.13 mM⁻¹ s⁻¹."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "Z-M01",
+              "quote": "substrate concentrations ranged from 2 to 20 mM MHET"
+            },
+            {
+              "supports": "condition",
+              "segment_id": "Z-T01D",
+              "quote": "10 min at 50 °C with 0.5 µM purified enzyme in 50 mM sodium phosphate, pH 7.5"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "Z-T01",
+              "quote": "Est30 WT | 1.17 ± 0.14 | 0.13"
+            }
+          ]
+        },
+        {
+          "assay": "MHET kinetics assay",
+          "variant": "Est30 M8 (I171K/G130L)",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 50,
+            "ph": 7.5,
+            "duration_min": 10,
+            "buffer": "sodium phosphate",
+            "buffer_mm": 50,
+            "enzyme_um": 0.5,
+            "substrate_min_mm": 2,
+            "substrate_max_mm": 20
+          },
+          "outcome": {
+            "status": "active",
+            "observation": "kcat 21.43 ± 1.12 s⁻¹; catalytic efficiency 4.70 mM⁻¹ s⁻¹."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "Z-M01",
+              "quote": "substrate concentrations ranged from 2 to 20 mM MHET"
+            },
+            {
+              "supports": "condition",
+              "segment_id": "Z-T01D",
+              "quote": "10 min at 50 °C with 0.5 µM purified enzyme in 50 mM sodium phosphate, pH 7.5"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "Z-T01",
+              "quote": "Est30 M8 (I171K/G130L) | 21.43 ± 1.12 | 4.70"
+            }
+          ]
+        },
+        {
+          "assay": "MHET condition profile",
+          "variant": "Est30 M8 (I171K/G130L)",
+          "substrate": "MHET",
+          "condition": {
+            "temperature_c": 50,
+            "ph": 7.5,
+            "duration_min": 10,
+            "buffer": "sodium phosphate",
+            "buffer_mm": 50,
+            "enzyme_um": 0.2,
+            "substrate_min_mm": 4.8,
+            "substrate_max_mm": 4.8
+          },
+          "outcome": {
+            "status": "active",
+            "observation": "The best tested conditions for MHET hydrolysis were 50 °C and pH 7.5."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "Z-M02",
+              "quote": "with 200 nM enzyme and 4.8 mM MHET in 50 mM sodium phosphate for 10 min"
+            },
+            {
+              "supports": "condition",
+              "segment_id": "Z-R01",
+              "quote": "50 °C and pH 7.5 as the best tested conditions"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "Z-R01",
+              "quote": "identified 50 °C and pH 7.5 as the best tested conditions for MHET hydrolysis."
+            }
+          ]
+        },
+        {
+          "assay": "PET scaffold screen",
+          "variant": "1TQH scaffold",
+          "substrate": "post-consumer bottle-grade PET powder",
+          "condition": {
+            "temperature_c": 50,
+            "ph": 8,
+            "duration_min": 1440,
+            "buffer": "sodium phosphate",
+            "buffer_mm": 100,
+            "enzyme_um": 0.5,
+            "substrate_min_mm": null,
+            "substrate_max_mm": null
+          },
+          "outcome": {
+            "status": "low_activity",
+            "observation": "Almost no PET activity relative to 1EVQ."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "Z-F02",
+              "quote": "for 24 h at 50 °C with 0.5 µM enzyme and 100 mM sodium phosphate at pH 8.0"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "Z-R02",
+              "quote": "the 1TQH scaffold showed almost no activity toward post-consumer bottle-grade PET powder compared with the 1EVQ scaffold."
+            }
+          ]
+        },
+        {
+          "assay": "PET scaffold screen",
+          "variant": "1EVQ scaffold",
+          "substrate": "post-consumer bottle-grade PET powder",
+          "condition": {
+            "temperature_c": 50,
+            "ph": 8,
+            "duration_min": 1440,
+            "buffer": "sodium phosphate",
+            "buffer_mm": 100,
+            "enzyme_um": 0.5,
+            "substrate_min_mm": null,
+            "substrate_max_mm": null
+          },
+          "outcome": {
+            "status": "low_activity",
+            "observation": "Approximately one seventh of the FAST-PETase activity in the same screen."
+          },
+          "evidence": [
+            {
+              "supports": "condition",
+              "segment_id": "Z-F02",
+              "quote": "for 24 h at 50 °C with 0.5 µM enzyme and 100 mM sodium phosphate at pH 8.0"
+            },
+            {
+              "supports": "outcome",
+              "segment_id": "Z-R02",
+              "quote": "The 1EVQ scaffold reached about one seventh of FAST-PETase activity in that screen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

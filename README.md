@@ -83,6 +83,6 @@ examples/
 ## 当前内容
 
 - [Claude Key Setup](scripts/claude-key-setup/README.md)：为 Claude Code 配置 StepFun，提供 Bash 和 PowerShell 脚本，以及[中文说明](scripts/claude-key-setup/zh-CN/README.md)和[英文说明](scripts/claude-key-setup/en/README.md)。
-- Cookbook 案例：待整理收录。
+- [Step 5 科研论文实验条件与负结果抽取](examples/step-5-ai-for-science/zh-CN/README.md) · 从酶学论文中抽取反应条件、负结果和证据，比较三档推理强度。[运行入口](examples/step-5-ai-for-science/README.md)
 
 后续加入案例时，在这里补充对应入口，方便直接浏览。
