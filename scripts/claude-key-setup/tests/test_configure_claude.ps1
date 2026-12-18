@@ -86,13 +86,13 @@ try {
     Push-Location $fixture
     try {
         Assert-True ((Find-ConfigFile 'new config[1].json') -ceq 'new config[1].json') 'Explicit path was changed.'
-        $backup = Update-ConfigFile 'new config[1].json' $expectedEndpoints[0] $fakeKey 'step-5-preview'
+        $backup = Update-ConfigFile 'new config[1].json' $expectedEndpoints[0] $fakeKey 'step-5'
     } finally { Pop-Location }
     $created = Join-Path $fixture 'new config[1].json'
     Assert-True ($null -eq $backup) 'A new config unexpectedly had a backup.'
     $result = Get-Content -LiteralPath $created -Raw -Encoding UTF8 | ConvertFrom-Json
     Assert-True ($result.env.ANTHROPIC_AUTH_TOKEN -ceq $fakeKey) 'Special characters in key were not preserved.'
-    Assert-True ($result.env.ANTHROPIC_MODEL -ceq 'step-5-preview') 'Model was not preserved.'
+    Assert-True ($result.env.ANTHROPIC_MODEL -ceq 'step-5') 'Model was not preserved.'
     Assert-True ($result.env.ANTHROPIC_BASE_URL -ceq $expectedEndpoints[0]) 'Official API endpoint was not preserved.'
     Assert-PrivateFileSecurity (Get-Acl -LiteralPath $created)
     $passed++
@@ -124,7 +124,7 @@ try {
     Write-Host "Completed Windows regression group $passed ($Language)."
 
     # Repeated runs cannot overwrite an earlier backup.
-    $backupAgain = Update-ConfigFile $existing $baseUrl 'another-test-only-key' 'step-5-preview'
+    $backupAgain = Update-ConfigFile $existing $baseUrl 'another-test-only-key' 'step-5'
     Assert-True ($backup -cne $backupAgain) 'Backup names collided.'
     Assert-Bytes $backup $original
     $passed++
@@ -144,7 +144,7 @@ try {
         $path = Join-Path $fixture ('invalid-' + [Guid]::NewGuid().ToString('N') + '.json')
         $bytes = $encoding.GetBytes($invalid)
         Write-PrivateFile $path $bytes
-        Assert-Throws { Update-ConfigFile $path $baseUrl $fakeKey 'step-5-preview' } 'Invalid config was accepted.'
+        Assert-Throws { Update-ConfigFile $path $baseUrl $fakeKey 'step-5' } 'Invalid config was accepted.'
         Assert-Bytes $path $bytes
         Assert-NoSidecars $fixture ((Split-Path $path -Leaf) + '.') 'Invalid config created sidecars.'
     }
@@ -157,7 +157,7 @@ try {
     Write-PrivateFile $locked $lockedBytes
     $lock = [System.IO.File]::Open($locked, [System.IO.FileMode]::Open, [System.IO.FileAccess]::Read, [System.IO.FileShare]::Read)
     try {
-        Assert-Throws { Update-ConfigFile $locked $baseUrl $fakeKey 'step-5-preview' } 'Locked replacement unexpectedly succeeded.'
+        Assert-Throws { Update-ConfigFile $locked $baseUrl $fakeKey 'step-5' } 'Locked replacement unexpectedly succeeded.'
         Assert-Bytes $locked $lockedBytes
     } finally { $lock.Dispose() }
     Assert-NoSidecars $fixture 'locked.json.tmp.' 'Failed update left a temp file.'
@@ -176,7 +176,7 @@ try {
             Remove-Item -LiteralPath $ConfigFile -Force
             throw 'Injected publication failure after original disappears.'
         }
-        try { Update-ConfigFile $recoveryTarget $baseUrl $fakeKey 'step-5-preview' } catch {
+        try { Update-ConfigFile $recoveryTarget $baseUrl $fakeKey 'step-5' } catch {
             $failureBackup = $_.Exception.Data['BackupFile']
         }
     } finally { Set-Item -Path Function:Publish-ConfigFile -Value $savedPublish }
@@ -192,7 +192,7 @@ try {
     # Directories are rejected before any backup/temp file is written.
     $directory = Join-Path $fixture 'directory.json'
     [System.IO.Directory]::CreateDirectory($directory) | Out-Null
-    Assert-Throws { Update-ConfigFile $directory $baseUrl $fakeKey 'step-5-preview' } 'Directory was accepted as a config.'
+    Assert-Throws { Update-ConfigFile $directory $baseUrl $fakeKey 'step-5' } 'Directory was accepted as a config.'
     Assert-NoSidecars $fixture 'directory.json.' 'Directory rejection created sidecars.'
     $passed++
     Write-Host "Completed Windows regression group $passed ($Language)."

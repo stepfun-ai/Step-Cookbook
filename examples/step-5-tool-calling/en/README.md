@@ -1,4 +1,4 @@
-# Step 5 Preview: Implement a complete tool-calling loop
+# Step 5: Implement a complete tool-calling loop
 
 [简体中文](../zh-CN/README.md) | **English**
 
@@ -6,7 +6,7 @@
 
 ## 1. Understand the model and tool calling
 
-Step 5 Preview accepts messages and generates replies, and it can also request tool calls in its response. An application supplies descriptions of available functions in `tools`. The model returns a function name and arguments, the application executes the function and sends back the result, and the model continues from there. [Model overview](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview) · [Tool-calling protocol](https://platform.stepfun.ai/docs/en/api-reference/tool-call)
+Step 5 accepts messages and generates replies, and it can also request tool calls in its response. An application supplies descriptions of available functions in `tools`. The model returns a function name and arguments, the application executes the function and sends back the result, and the model continues from there. [Model overview](https://platform.stepfun.com/docs/zh/guides/models/step-5) · [Tool-calling protocol](https://platform.stepfun.ai/docs/en/api-reference/tool-call)
 
 This division of responsibilities is central to tool integration: the model chooses calls, while the program validates arguments, executes functions, and returns results. For calculations or data queries, actual values come from local functions or backend services. Call identifiers in the conversation connect each request to its result.
 
@@ -21,7 +21,7 @@ This guide is for developers who write Python functions and want to connect a mo
 **Required knowledge:** Familiarity with Python functions, dictionaries, and JSON.
 
 - Python 3.10 or later.
-- A StepFun API key with access to `step-5-preview`.
+- A StepFun API key with access to `step-5`.
 
 ### 2.2 Create a Python environment
 
@@ -236,7 +236,7 @@ def finish_tool_result(task, choice, calls, trace):
 ```python
 TOOL_OPTIONS = {"tool_choice": "auto", "max_rounds": 5, "max_tool_calls": 8}
 
-def run_loop(task, call_api, model="step-5-preview", max_rounds=5,
+def run_loop(task, call_api, model="step-5", max_rounds=5,
              tool_choice="auto", max_tool_calls=8):
     messages = [
         {"role": "system", "content": "Use the calculate tool for arithmetic. Claim a tool execution only when it actually occurred, and report tool failures accurately. Return only a JSON object with answer and explanation fields. Set answer to a number, a greeting string, or null if the task cannot be completed."},
@@ -280,7 +280,7 @@ After the model selects a tool, the program appends the original assistant messa
 Ask the model to add 18 and 6, then divide by 4. The final result should be 6. The tool execution records expose the intermediate and final values computed by the program.
 
 ```python
-MODEL = "step-5-preview"
+MODEL = "step-5"
 task = {"text": "Use the tool to calculate (18 + 6) / 4.", "answer": 6, "needs_tool": True}
 call_api = lambda payload: chat(payload, api_key, REGION)
 result = run_loop(task, call_api, model=MODEL, **TOOL_OPTIONS)

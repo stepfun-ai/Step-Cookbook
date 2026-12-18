@@ -14,7 +14,7 @@
 - ✅ 自动备份原配置
 - ✅ 隐藏 API Key 输入，限制新配置、备份和临时文件的访问权限
 - ✅ 仅替换 `env`，保留 `hooks`、`theme`、插件等其他配置
-- ✅ 默认使用 `step-5-preview`，支持自定义模型名称
+- ✅ 默认使用 `step-5`，支持自定义模型名称
 - ✅ 跨平台支持（macOS、Linux、Windows）
 
 ## 快速开始
@@ -80,7 +80,7 @@ bash configure_claude.sh -c /path/to/settings.json
 2. ✅ 查找/创建配置文件
 3. ✅ 显示菜单（StepFun 两个选项）
 4. ✅ 输入 API Key（隐藏输入内容）
-5. ✅ 输入模型名称（默认 `step-5-preview`，可回车跳过；也可输入 `step-3.5-flash` 等其他模型名称）
+5. ✅ 输入模型名称（默认 `step-5`，可回车跳过；也可输入 `step-3.5-flash` 等其他模型名称）
 6. ✅ 备份原配置
 7. ✅ 仅替换配置中的 `env`，保留其他字段
 8. ✅ 提示重启 Claude Code
@@ -93,7 +93,7 @@ bash configure_claude.sh
 
 # 选择 1 (StepFun 官方 API)
 # 输入 API Key: sk-xxx
-# 模型名称: step-5-preview (或回车使用默认)
+# 模型名称: step-5 (或回车使用默认)
 ```
 
 ```powershell
@@ -102,7 +102,7 @@ bash configure_claude.sh
 
 # 选择 1 (StepFun 官方 API)
 # 输入 API Key: sk-xxx
-# 模型名称: step-5-preview (或回车使用默认)
+# 模型名称: step-5 (或回车使用默认)
 ```
 
 ## 脚本说明
