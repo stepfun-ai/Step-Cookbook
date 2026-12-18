@@ -25,8 +25,8 @@ tests/
   test_configure_claude.ps1
 ```
 
-Both versions replace only the top-level `env` object, preserve settings such as `hooks` and `theme`, and default to `step-5-preview`. They support the StepFun API and Step Plan.
-两种语言版本都只替换顶层 `env`，保留 `hooks`、`theme` 等其他字段，默认模型为 `step-5-preview`，支持官方 API 与 Step Plan。
+Both versions replace only the top-level `env` object, preserve settings such as `hooks` and `theme`, and default to `step-5`. They support the StepFun API and Step Plan.
+两种语言版本都只替换顶层 `env`，保留 `hooks`、`theme` 等其他字段，默认模型为 `step-5`，支持官方 API 与 Step Plan。
 
 API key input is hidden. Credentials are kept out of Bash subprocess arguments, and new configuration, backup, and temporary files use restricted permissions. Windows runs without requiring administrator privileges.
 API Key 输入隐藏；Bash 子进程参数中不包含 Key；新配置、备份和临时文件限制访问权限。Windows 无需管理员权限。

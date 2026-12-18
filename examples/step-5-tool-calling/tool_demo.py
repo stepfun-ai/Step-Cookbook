@@ -1,4 +1,4 @@
-"""Step 5 Preview 工具调用：从函数定义到结果回传
+"""Step 5 工具调用：从函数定义到结果回传
 默认运行最小示例；--full 执行正文全部实验。参数按原文章分组，可直接修改。"""
 from pathlib import Path
 
@@ -126,7 +126,7 @@ def main(full=False):
     # 3.3 把调用、执行和回传连起来
     TOOL_OPTIONS = {"tool_choice": "auto", "max_rounds": 5, "max_tool_calls": 8}
 
-    def run_loop(task, call_api, model="step-5-preview", max_rounds=5,
+    def run_loop(task, call_api, model="step-5", max_rounds=5,
                  tool_choice="auto", max_tool_calls=8):
         messages = [
             {"role": "system", "content": "需要算术运算时使用 calculate 工具，不能声称执行未调用的工具。工具失败时如实说明。最终回答仅输出 JSON 对象，包含 answer 和 explanation；answer 是数值、问候字符串或无法完成时的 null。"},
@@ -163,7 +163,7 @@ def main(full=False):
         raise RuntimeError("达到模型请求轮数上限")
 
     # 3.4 运行一个两步运算
-    MODEL = "step-5-preview"
+    MODEL = "step-5"
     task = {"text": "请用工具计算 (18 + 6) / 4。", "answer": 6, "needs_tool": True}
     call_api = lambda payload: chat(payload, api_key, REGION)
     result = run_loop(task, call_api, model=MODEL, **TOOL_OPTIONS)

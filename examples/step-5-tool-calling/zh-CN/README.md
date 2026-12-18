@@ -1,4 +1,4 @@
-# Step 5 Preview 工具调用：从函数定义到结果回传
+# Step 5 工具调用：从函数定义到结果回传
 
 **简体中文** | [English](../en/README.md)
 
@@ -6,7 +6,7 @@
 
 ## 1. 认识模型与工具调用
 
-Step 5 Preview 接收消息并生成回复，也可以在回复中提出工具调用请求。应用把可用函数描述放入 `tools`，模型返回函数名与参数，应用执行后再把结果传回，模型据此继续处理。[模型概览](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview) · [工具调用机制](https://platform.stepfun.ai/docs/en/api-reference/tool-call)
+Step 5 接收消息并生成回复，也可以在回复中提出工具调用请求。应用把可用函数描述放入 `tools`，模型返回函数名与参数，应用执行后再把结果传回，模型据此继续处理。[模型概览](https://platform.stepfun.com/docs/zh/guides/models/step-5) · [工具调用机制](https://platform.stepfun.ai/docs/en/api-reference/tool-call)
 
 这条分工决定了工具集成的核心：模型负责选择调用，程序负责参数检查、实际执行与结果回传。例如接入计算或数据查询时，真实数据来自本地函数或后端服务；对话中的调用标识负责连接请求与结果。
 
@@ -23,7 +23,7 @@ Step 5 Preview 接收消息并生成回复，也可以在回复中提出工具�
 **需要准备：**
 
 - Python 3.10 或以上版本、一个终端和任意代码编辑器。
-- [StepFun 开放平台](https://platform.stepfun.com/)账号，已创建 API Key，并确认可以调用 `step-5-preview`。
+- [StepFun 开放平台](https://platform.stepfun.com/)账号，已创建 API Key，并确认可以调用 `step-5`。
 - 可以访问所用区域 API 的网络环境。真实调用会使用账户额度。
 
 ### 2.2 创建 Python 环境
@@ -239,7 +239,7 @@ def finish_tool_result(task, choice, calls, trace):
 ```python
 TOOL_OPTIONS = {"tool_choice": "auto", "max_rounds": 5, "max_tool_calls": 8}
 
-def run_loop(task, call_api, model="step-5-preview", max_rounds=5,
+def run_loop(task, call_api, model="step-5", max_rounds=5,
              tool_choice="auto", max_tool_calls=8):
     messages = [
         {"role": "system", "content": "需要算术运算时使用 calculate 工具，不能声称执行未调用的工具。工具失败时如实说明。最终回答仅输出 JSON 对象，包含 answer 和 explanation；answer 是数值、问候字符串或无法完成时的 null。"},
@@ -283,7 +283,7 @@ def run_loop(task, call_api, model="step-5-preview", max_rounds=5,
 请求先求 18 + 6，再除以 4。完整结果应为 6；工具执行记录可以看到程序算出的中间值与最终值。
 
 ```python
-MODEL = "step-5-preview"
+MODEL = "step-5"
 task = {"text": "请用工具计算 (18 + 6) / 4。", "answer": 6, "needs_tool": True}
 call_api = lambda payload: chat(payload, api_key, REGION)
 result = run_loop(task, call_api, model=MODEL, **TOOL_OPTIONS)

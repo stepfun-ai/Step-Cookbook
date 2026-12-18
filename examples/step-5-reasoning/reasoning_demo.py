@@ -1,4 +1,4 @@
-"""Step 5 Preview 推理强度调参：比较结果质量、耗时与用量
+"""Step 5 推理强度调参：比较结果质量、耗时与用量
 默认运行最小示例；--full 执行正文全部实验。参数按原文章分组，可直接修改。"""
 from pathlib import Path
 
@@ -71,7 +71,7 @@ def main(full=False):
     api_key = get_key()
 
     # 3.1 准备输入与明确答案
-    MODEL = "step-5-preview"
+    MODEL = "step-5"
     MAX_TOKENS = 4096
     SAMPLES = [
         {"id": "sum_even", "prompt": "把 18、7、26、13、12 中的偶数相加。只返回 JSON，字段 answer 为整数。", "answer": 56},

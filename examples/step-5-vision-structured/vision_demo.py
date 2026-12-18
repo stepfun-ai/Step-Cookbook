@@ -1,4 +1,4 @@
-"""Step 5 Preview 图像理解与结构化输出：从图片到可用 JSON
+"""Step 5 图像理解与结构化输出：从图片到可用 JSON
 默认运行最小示例；--full 执行正文全部实验。参数按原文章分组，可直接修改。"""
 from pathlib import Path
 
@@ -73,7 +73,7 @@ def main(full=False):
     api_key = get_key()
 
     # 3.1 定义字段和输出约束
-    MODEL = "step-5-preview"
+    MODEL = "step-5"
     ASSET_DIR = PACKAGE_DIR / "assets/vision"
     IMAGES = [
         {"file": "clear.png", "expected": {"A": 12, "B": 7, "C": 5}},

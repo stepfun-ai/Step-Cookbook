@@ -14,7 +14,7 @@ This folder contains the standalone English scripts. The [Chinese version](../zh
 - Automatic backups of existing configuration files
 - Restricted access to new configuration files, backups, and temporary files
 - Replacement of only `env`, preserving `hooks`, `theme`, plugin settings, and other fields
-- `step-5-preview` as the default model, with support for custom model names
+- `step-5` as the default model, with support for custom model names
 - Support for macOS, Linux, WSL, and Windows
 
 ## Quick start
@@ -81,7 +81,7 @@ The script also checks for `settings.local.json` if it does not find `settings.j
 2. Locate the configuration file, or prepare to create one.
 3. Choose the StepFun Official API or Step Plan.
 4. Enter your API key; the input is hidden.
-5. Enter a model name, or press Enter to use `step-5-preview`. Other names, such as `step-3.5-flash`, can also be entered.
+5. Enter a model name, or press Enter to use `step-5`. Other names, such as `step-3.5-flash`, can also be entered.
 6. Back up the existing configuration.
 7. Replace the entire `env` object while preserving other fields.
 8. Restart Claude Code to apply the changes.
@@ -94,7 +94,7 @@ bash configure_claude.sh
 
 # Select 1 for the StepFun Official API.
 # Enter your API key when prompted; it will not be displayed.
-# Enter step-5-preview, or press Enter to accept the default.
+# Enter step-5, or press Enter to accept the default.
 ```
 
 ```powershell
@@ -103,7 +103,7 @@ bash configure_claude.sh
 
 # Select 1 for the StepFun Official API.
 # Enter your API key when prompted; it will not be displayed.
-# Enter step-5-preview, or press Enter to accept the default.
+# Enter step-5, or press Enter to accept the default.
 ```
 
 ## Included scripts

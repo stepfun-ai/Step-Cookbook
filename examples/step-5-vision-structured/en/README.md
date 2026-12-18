@@ -1,4 +1,4 @@
-# Step 5 Preview: Turn image content into structured JSON
+# Step 5: Turn image content into structured JSON
 
 [简体中文](../zh-CN/README.md) | **English**
 
@@ -6,7 +6,7 @@
 
 ## 1. Image understanding and structured outputs
 
-Step 5 Preview can read text and images in the same message and respond with text. “Multimodal” means that the model can combine different input types. This guide uses its image-understanding capability to read tables. [Model and input types](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview)
+Step 5 can read text and images in the same message and respond with text. “Multimodal” means that the model can combine different input types. This guide uses its image-understanding capability to read tables. [Model and input types](https://platform.stepfun.com/docs/zh/guides/models/step-5)
 
 Applications often need to pass extracted information to other code. JSON Schema describes the target object using field names, types, and required fields; structured outputs use that schema to constrain the response shape. Whether the image was read correctly still requires a task-specific check. [Structured outputs](https://platform.stepfun.com/docs/zh/guides/developer/json-mode)
 
@@ -21,7 +21,7 @@ This guide is for developers integrating image extraction into Python projects. 
 **Required knowledge:** Familiarity with Python functions, dictionaries, and JSON.
 
 - Python 3.10 or later.
-- A StepFun API key with access to `step-5-preview`.
+- A StepFun API key with access to `step-5`.
 - Sample images: the three PNG files linked below, saved under `assets/vision/` in your project.
 
 ### 2.2 Create a Python environment
@@ -177,7 +177,7 @@ This guide includes three PNG files. Copy the supplied `assets` directory into y
 All three fields are required, each value must be an integer or `null`, and additional fields are not allowed. `null` indicates that the image does not provide a readable numeric value. Reference answers are used to check the result and are not included in the request.
 
 ```python
-MODEL = "step-5-preview"
+MODEL = "step-5"
 ASSET_DIR = Path("assets/vision")
 IMAGES = [
     {"file": "clear.png", "expected": {"A": 12, "B": 7, "C": 5}},
@@ -309,7 +309,7 @@ save_json(output_dir / "my_image.json", my_result)
 
 Place your images in `ASSET_DIR`, then add their filenames and known reference answers to `IMAGES`. If only the image changes, the calling code can stay the same. When adding fields, update the extraction instructions, schema, and checking function together. In an application, retain both structural checks and business-field checks before passing the Python object downstream.
 
-Model and image-input reference: [Step 5 Preview](https://platform.stepfun.ai/docs/en/guides/models/step-5-preview). The three sample images are demonstration assets generated for this project.
+Model and image-input reference: [Step 5](https://platform.stepfun.ai/docs/en/guides/models/step-5). The three sample images are demonstration assets generated for this project.
 
 ## 7. Companion code and starter project
 

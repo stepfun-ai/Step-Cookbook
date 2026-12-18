@@ -1,4 +1,4 @@
-# Step 5 Preview 图像理解与结构化输出：从图片到可用 JSON
+# Step 5 图像理解与结构化输出：从图片到可用 JSON
 
 **简体中文** | [English](../en/README.md)
 
@@ -6,7 +6,7 @@
 
 ## 1. 认识图像理解与结构化输出
 
-Step 5 Preview 可以在同一条消息中读取文字与图片，并以文本回答。这里的“多模态”指模型能结合不同形式的输入；本篇用其中的图像理解能力读取表格。[模型与输入类型](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview)
+Step 5 可以在同一条消息中读取文字与图片，并以文本回答。这里的“多模态”指模型能结合不同形式的输入；本篇用其中的图像理解能力读取表格。[模型与输入类型](https://platform.stepfun.com/docs/zh/guides/models/step-5)
 
 项目通常需要把读取结果继续交给程序。JSON Schema 用字段名、类型和必填条件描述目标对象，结构化输出据此限制返回形状。图片中的信息是否读对，仍需要结合任务内容判断。[结构化输出说明](https://platform.stepfun.com/docs/zh/guides/developer/json-mode)
 
@@ -23,7 +23,7 @@ Step 5 Preview 可以在同一条消息中读取文字与图片，并以文本�
 **需要准备：**
 
 - Python 3.10 或以上版本、一个终端和任意代码编辑器。
-- [StepFun 开放平台](https://platform.stepfun.com/)账号，已创建 API Key，并确认可以调用 `step-5-preview`。
+- [StepFun 开放平台](https://platform.stepfun.com/)账号，已创建 API Key，并确认可以调用 `step-5`。
 - 可以访问所用区域 API 的网络环境。真实调用会使用账户额度。
 - 样例图片：下文列出的三个 PNG，放在项目的 `assets/vision/` 中。
 
@@ -180,7 +180,7 @@ api_key = get_key()
 三个字段均为必填，值允许整数或 `null`；不接受额外字段。`null` 表示图片没有给出可辨认的数值。参考答案用于结果核对，不写入请求。
 
 ```python
-MODEL = "step-5-preview"
+MODEL = "step-5"
 ASSET_DIR = Path("assets/vision")
 IMAGES = [
     {"file": "clear.png", "expected": {"A": 12, "B": 7, "C": 5}},
@@ -310,7 +310,7 @@ save_json(output_dir / "my_image.json", my_result)
 
 自己的图片先放到 `ASSET_DIR`，在 `IMAGES` 添加文件名与已知参考答案。只换图片而字段不变时，调用代码无需修改；新增字段时，同步调整提取指令、Schema 和核对函数。正式接入应用时，保留结构检查与业务字段检查，再把得到的 Python 对象传给下游。
 
-模型与图片输入依据：[Step 5 Preview](https://platform.stepfun.ai/docs/en/guides/models/step-5-preview)。三张示例图片为本项目生成的演示材料。
+模型与图片输入依据：[Step 5](https://platform.stepfun.ai/docs/en/guides/models/step-5)。三张示例图片为本项目生成的演示材料。
 
 ## 7. 配套代码与运行脚手架
 

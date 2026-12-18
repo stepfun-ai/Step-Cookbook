@@ -212,13 +212,13 @@ case "$CHOICE" in
     1)
         PROVIDER="stepfun-official"
         PROMPT="Enter your StepFun API Key: "
-        DEFAULT_MODEL="step-5-preview"
+        DEFAULT_MODEL="step-5"
         BASE_URL="https://api.stepfun.ai/"
         ;;
     2)
         PROVIDER="stepfun-plan"
         PROMPT="Enter your StepFun API Key: "
-        DEFAULT_MODEL="step-5-preview"
+        DEFAULT_MODEL="step-5"
         BASE_URL="https://api.stepfun.ai/step_plan"
         ;;
 esac

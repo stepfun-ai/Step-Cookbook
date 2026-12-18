@@ -1,4 +1,4 @@
-# Step 5 Preview: Tune reasoning effort to compare quality, latency, and usage
+# Step 5: Tune reasoning effort to compare quality, latency, and usage
 
 [简体中文](../zh-CN/README.md) | **English**
 
@@ -6,7 +6,7 @@
 
 ## 1. Understand the model and reasoning effort
 
-Step 5 Preview is a multimodal model that accepts text, image, and video inputs and generates text. Applications provide messages, source material, and tools through the API for the model to interpret, reason over, and answer. [Model overview](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview)
+Step 5 is a multimodal model that accepts text, image, and video inputs and generates text. Applications provide messages, source material, and tools through the API for the model to interpret, reason over, and answer. [Model overview](https://platform.stepfun.com/docs/zh/guides/models/step-5)
 
 Reasoning effort is the level of reasoning computation you select for a task. Configure it with `reasoning_effort` in the Chat Completions API. It is separate from controls for response length and writing style. Choose a level by considering answer quality, waiting time, and token usage together. [Reasoning parameters](https://platform.stepfun.com/docs/zh/guides/developer/reasoning)
 
@@ -21,7 +21,7 @@ This guide is for developers familiar with Python functions and JSON. You will s
 **Required knowledge:** Familiarity with Python functions, dictionaries, and JSON.
 
 - Python 3.10 or later.
-- A StepFun API key with access to `step-5-preview`.
+- A StepFun API key with access to `step-5`.
 
 ### 2.2 Create a Python environment
 
@@ -166,7 +166,7 @@ api_key = get_key()
 The three inputs cover filtered summation, ordering under constraints, and set counting. The reference `answer` is used only for local checks and is not sent to the model. Each final response must be a JSON object containing only the `answer` field, so the program can read it consistently.
 
 ```python
-MODEL = "step-5-preview"
+MODEL = "step-5"
 MAX_TOKENS = 4096
 SAMPLES = [
     {"id": "sum_even", "prompt": "Add the even numbers in this list: 18, 7, 26, 13, 12. Return only a JSON object with an integer answer field.", "answer": 56},
@@ -225,7 +225,7 @@ Inspect `content`, `success`, `elapsed_seconds`, and `usage` in the output. The 
 
 ## 4. Compare three reasoning effort levels
 
-`reasoning_effort` accepts `low`, `medium`, and `high`; see the [Step 5 Preview model documentation](https://platform.stepfun.ai/docs/en/guides/models/step-5-preview). This comparison holds the model, inputs, prompt requirements, output format, and output limit constant and changes only reasoning effort.
+`reasoning_effort` supports `low`, `medium`, `high`, `xhigh`, and `max`. This comparison uses `low`, `medium`, and `high`; see the [Step 5 model documentation](https://platform.stepfun.ai/docs/en/guides/models/step-5). It holds the model, inputs, prompt requirements, output format, and output limit constant and changes only reasoning effort.
 
 With `REPEATS = 1`, the following code sends nine additional requests. This is enough to learn the workflow. To observe variability, increase the number of repetitions on your own task set. A fixed random seed shuffles the request order so that requests for one level are not all concentrated at the end of the experiment.
 

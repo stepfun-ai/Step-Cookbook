@@ -1,4 +1,4 @@
-# Step 5 Preview 推理强度调参：比较结果质量、耗时与用量
+# Step 5 推理强度调参：比较结果质量、耗时与用量
 
 **简体中文** | [English](../en/README.md)
 
@@ -6,7 +6,7 @@
 
 ## 1. 认识模型与推理强度
 
-Step 5 Preview 是支持文本、图片和视频输入、生成文本结果的多模态模型。应用通过 API 提供消息、材料和工具，它据此完成理解、推理与回答。[模型概览](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview)
+Step 5 是支持文本、图片和视频输入、生成文本结果的多模态模型。应用通过 API 提供消息、材料和工具，它据此完成理解、推理与回答。[模型概览](https://platform.stepfun.com/docs/zh/guides/models/step-5)
 
 推理强度是开发者为任务选择的推理投入档位。在 Chat Completions 接口中使用 `reasoning_effort` 配置；它与回答长短、语言风格属于不同的控制项。实际开发需要结合答案质量、等待时间和 token 用量选择档位。[推理参数说明](https://platform.stepfun.com/docs/zh/guides/developer/reasoning)
 
@@ -23,7 +23,7 @@ Step 5 Preview 是支持文本、图片和视频输入、生成文本结果的�
 **需要准备：**
 
 - Python 3.10 或以上版本、一个终端和任意代码编辑器。
-- [StepFun 开放平台](https://platform.stepfun.com/)账号，已创建 API Key，并确认可以调用 `step-5-preview`。
+- [StepFun 开放平台](https://platform.stepfun.com/)账号，已创建 API Key，并确认可以调用 `step-5`。
 - 可以访问所用区域 API 的网络环境。真实调用会使用账户额度。
 
 ### 2.2 创建 Python 环境
@@ -169,7 +169,7 @@ api_key = get_key()
 三个输入分别覆盖筛选求和、条件排序、集合计数。`answer` 只用于本地核对，不会发给模型。最终回答统一为只有 `answer` 字段的 JSON 对象，便于程序读取。
 
 ```python
-MODEL = "step-5-preview"
+MODEL = "step-5"
 MAX_TOKENS = 4096
 SAMPLES = [
     {"id": "sum_even", "prompt": "把 18、7、26、13、12 中的偶数相加。只返回 JSON，字段 answer 为整数。", "answer": 56},
@@ -226,7 +226,7 @@ print(json.dumps(baseline, ensure_ascii=False, indent=2))
 
 ## 4. 只调整推理强度，比较三组结果
 
-`reasoning_effort` 使用 `low`、`medium`、`high` 三档；接口依据见 [Step 5 Preview 模型说明](https://platform.stepfun.ai/docs/en/guides/models/step-5-preview)。以下对照固定模型、输入、提示要求、输出格式和输出上限，仅改变推理强度。
+`reasoning_effort` 支持 `low`、`medium`、`high`、`xhigh`、`max` 五档；本篇对照 `low`、`medium`、`high` 三档，接口依据见 [Step 5 模型说明](https://platform.stepfun.ai/docs/en/guides/models/step-5)。以下对照固定模型、输入、提示要求、输出格式和输出上限，仅改变推理强度。
 
 `REPEATS = 1` 会再发送九次请求。适合先了解流程；需要观察波动时，在自己的任务集上增加重复次数。固定随机种子打乱顺序，避免某一档请求全部集中在实验末尾。
 
